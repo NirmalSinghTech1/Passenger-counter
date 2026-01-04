@@ -5,6 +5,7 @@ npm install
 npm start
 ```
 
+This project is made using HTML, CSS and JavaScript.
 
 
 Happy Coding!
